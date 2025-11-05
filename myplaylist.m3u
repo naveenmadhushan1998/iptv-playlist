@@ -1,0 +1,36 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ChannelEye.lk@SD" group-title="Sri Lanka",Channel Eye_Nav_TV
+https://edge4-moblive.yuppcdn.net/trans1sd/smil:nettv15.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CharanaTV.lk@SD" group-title="Sri Lanka",Charana TV_Nav_TV
+https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
+#EXTINF:-1 tvg-id="HiruTV.lk@SD" group-title="Sri Lanka",Hiru TV_Nav_TV
+https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+#EXTINF:-1 tvg-id="ITN.lk@SD" group-title="Sri Lanka",ITN_Nav_TV
+https://edge4-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="JayaTV.lk@SD" group-title="Sri Lanka",Jaya TV_Nav_TV
+https://edge3-moblive.yuppcdn.net/drm/smil:jayamagatvdrm.smil/index.m3u8
+#EXTINF:-1 tvg-id="MMCTVUSA.us@SD" group-title="Sri Lanka",MMC TV USA_Nav_TV
+https://live.relentlessinnovations.net:1936/rspe-tv/rspe-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NethraTV.lk@SD" group-title="Sri Lanka",Nethra TV_Nav_TV
+https://edge3-moblive.yuppcdn.net/transsd/smil:chii02.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="Rupavahini.lk@SD" group-title="Sri Lanka",Rupavahini_Nav_TV
+https://edge2-moblive.yuppcdn.net/transsd/smil:runi01.smil/playlist.m3u8?dvr
+#EXTINF:-1 tvg-id="ShakthiTV.lk@SD" group-title="Sri Lanka",Shakthi TV_Nav_TV
+https://edge4-moblive.yuppcdn.net/transsd/smil:saktv10.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="ShraddhaTV.lk@SD" group-title="Sri Lanka",Shraddha TV_Nav_TV
+https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8
+#EXTINF:-1 tvg-id="SirasaTV.lk@SD" group-title="Sri Lanka",Sirasa TV_Nav_TV
+https://edge2-moblive.yuppcdn.net/transsd/smil:sirtv09.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="SiyathaTV.lk@SD" group-title="Sri Lanka",Siyatha TV_Nav_TV
+https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
+#EXTINF:-1 tvg-id="StarTamilTelevision.lk@SD" group-title="Sri Lanka",Star Tamil Television_Nav_TV
+https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="Swarnavahini.lk@SD" group-title="Sri Lanka",Swarnavahini_Nav_TV
+https://jk3lz8xklw79-hls-live.5centscdn.com/live/6226f7cbe59e99a90b5cef6f94f966fd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TheBuddhist.lk@SD" group-title="Sri Lanka",The Buddhist_Nav_TV
+https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8
+#EXTINF:-1 tvg-id="TNLTV.lk@SD" group-title="Sri Lanka",TNL TV_Nav_TV
+https://edge3-moblive.yuppcdn.net/transsd/smil:tnl12.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="TV1.lk@SD" group-title="Sri Lanka",TV 1_Nav_TV
+https://edge4-moblive.yuppcdn.net/trans1sd/smil:tv111.smil/playlist.m3u8
+#EX
